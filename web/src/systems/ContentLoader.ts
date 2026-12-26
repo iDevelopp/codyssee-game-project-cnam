@@ -652,7 +652,7 @@ export class ContentLoader {
     try {
       response = await fetch(url);
     } catch (e) {
-      throw new Error(`ContentLoader: network error fetching "${url}": ${String(e)}`);
+      throw new Error(`ContentLoader: network error fetching "${url}": ${String(e)}`, { cause: e });
     }
     if (!response.ok) {
       throw new Error(

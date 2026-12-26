@@ -75,4 +75,4 @@ const game = new Phaser.Game(config);
 
 // Expose the game instance for QA / debug tooling (Playwright introspection).
 // Kept in prod builds intentionally: read-only inspection, no gameplay impact.
-(window as any).__game = game;
+(window as unknown as { __game: Phaser.Game }).__game = game;

@@ -4,3 +4,6 @@ dist/
 *.local
 
 tests/e2e/screenshots/
+coverage/
+playwright-report/
+test-results/

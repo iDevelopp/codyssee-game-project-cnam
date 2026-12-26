@@ -1,5 +1,7 @@
 import type Phaser from 'phaser';
 
+// Listeners of the game bus take whatever payload their event defines.
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Handler = (...args: any[]) => void;
 
 /**
